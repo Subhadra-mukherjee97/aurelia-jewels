@@ -1,0 +1,303 @@
+
+/* NEW ARRIVALS SECTION */
+
+.new-arrivals {
+    padding: 100px 8%;
+    background-color: #f5f0e6;
+    color: #151515;
+}
+
+/* SECTION HEADING */
+
+.new-arrivals-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.new-arrivals-heading > p {
+    color: #b58b45;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.new-arrivals-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 500;
+    color: #30251f;
+    margin-bottom: 15px;
+}
+
+.new-arrivals-heading span {
+    color: #74665b;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* EDITORIAL LAYOUT */
+
+.editorial-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* FEATURED PRODUCT */
+
+.featured-arrival {
+    background-color: #e9dfce;
+    overflow: hidden;
+}
+
+.featured-arrival-image {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.featured-arrival-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.featured-arrival:hover .featured-arrival-image img {
+    transform: scale(1.05);
+}
+
+.editorial-label {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    background-color: #d6b66c;
+    color: #151515;
+    padding: 10px 15px;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.featured-arrival-info {
+    padding: 30px;
+}
+
+.featured-arrival-info > p {
+    color: #8b765d;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.featured-arrival-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: #30251f;
+    margin-bottom: 12px;
+}
+
+.featured-arrival-info h4 {
+    font-size: 19px;
+    color: #8b6b35;
+    margin-bottom: 22px;
+}
+
+.featured-arrival-info button {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #a17d42;
+    color: #30251f;
+    padding: 0 0 8px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.featured-arrival-info button:hover {
+    color: #b58b45;
+}
+
+/* SIDE PRODUCTS */
+
+.side-arrivals {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.side-arrival-card {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    flex: 1;
+    min-height: 250px;
+    background-color: #ffffff;
+    overflow: hidden;
+    border: 1px solid rgba(181, 139, 69, 0.2);
+}
+
+.side-arrival-image {
+    width: 100%;
+    height: 100%;
+    min-height: 250px;
+    overflow: hidden;
+}
+
+.side-arrival-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.side-arrival-card:hover .side-arrival-image img {
+    transform: scale(1.08);
+}
+
+/* SIDE PRODUCT DETAILS */
+
+.side-arrival-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 22px;
+}
+
+.side-arrival-category {
+    color: #b58b45;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.side-arrival-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 500;
+    color: #30251f;
+    margin-bottom: 10px;
+}
+
+.side-arrival-description {
+    color: #83766b;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 13px;
+}
+
+.side-arrival-info h4 {
+    color: #8b6b35;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.side-arrival-info button {
+    align-self: flex-start;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #c49a45;
+    color: #30251f;
+    padding: 0 0 6px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.side-arrival-info button:hover {
+    color: #b58b45;
+}
+
+/* VIEW ALL BUTTON */
+
+.view-all {
+    text-align: center;
+    margin-top: 55px;
+}
+
+.view-all button {
+    background-color: #151515;
+    color: #d6b66c;
+    border: 1px solid #151515;
+    padding: 16px 38px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.view-all button:hover {
+    background-color: transparent;
+    color: #151515;
+    border-color: #b58b45;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .editorial-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-arrival-image {
+        height: 450px;
+    }
+    .side-arrivals {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .side-arrival-card {
+        min-height: 240px;
+        display: flex;
+        flex-direction: column;
+    }
+    .side-arrival-image {
+        width: 100%;
+        height: 220px;
+    }
+    .side-arrival-info {
+        width: 100%;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .new-arrivals {
+        padding: 65px 6%;
+    }
+
+    .new-arrivals-heading h2 {
+        font-size: 34px;
+    }
+
+    .featured-arrival-image {
+        height: 350px;
+    }
+
+    .featured-arrival-info {
+        padding: 22px;
+    }
+
+    .featured-arrival-info h3 {
+        font-size: 25px;
+    }
+
+    .side-arrival-card {
+        grid-template-columns: 1fr;
+    }
+
+    .side-arrival-image {
+        height: 280px;
+    }
+
+    .side-arrival-info {
+        padding: 22px;
+    }
+}

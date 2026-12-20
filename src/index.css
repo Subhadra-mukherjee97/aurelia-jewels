@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+ :root {
+  --black: #0d0d0d;
+  --dark: #151515;
+  --gold: #d6b66c;
+  --light-gold: #f0d99a;
+  --white: #ffffff;
+  --grey: #b8b8b8;
+
+  --heading-font: 'Playfair Display', serif;
+  --body-font: 'DM Sans', sans-serif;
+ } 
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+ }
+ html {
+  scroll-behavior : smooth;
+ }
+ body {
+  font-family: var(--body-font);
+  background-color: var(--black);
+  color: var(--white);
+  overflow-x: hidden;
+ }
+ a {
+  text-decoration: none;
+  color: inherit;
+ }
+ button {
+  cursor: pointer;
+  font-family: inherit;
+ }
+ img {
+  max-width: 100%;
+  display: block;
+ }
+ h1, h2, h3, h4 {
+  font-family: var(--heading-font);
+  font-weight: 500;
+ }
+ ::selection {
+  background-color: var(--gold);
+  color: var(--black);
+ }
+ .navbar {
+  width:100%;
+  min-height: 65px;
+  padding: 15px 4%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0d0d0d;
+  border-bottom: 1px solid rgba(214, 184, 108,0.2);
+ }
+.logo {
+ display:flex;
+ align-items: center;
+ gap: 10px;
+ font-family: 'Playfair Display', serif;
+ font-size: 20px;
+ letter-spacing: 2px;
+ color: #d6b66c;
+}
+.logo-diamond {
+  font-size: 24px;
+  color: #d6b66c;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  color: var(--white);
+  font-size: 13px;
+}
+.nav-links li {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.nav-links li:hover {
+  color: #d6b66c;
+}
+@media (max-width:600px) {
+  .navbar {
+    padding: 15px 4%;
+  }
+  .nav-links {
+    gap: 10px;
+    font-size: 10px;
+  }
+  .logo {
+    font-size: 15px;
+  }
+}

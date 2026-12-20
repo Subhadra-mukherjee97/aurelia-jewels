@@ -1,0 +1,48 @@
+
+.luxury-hero {
+    width: 100%;
+    background-color: #0d0d0d;
+    overflow: hidden;
+}
+.hero-banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+@media (max-width: 768px) {
+    .hero-banner {
+        width: 100%;
+        height: auto;
+    }
+}
+.luxury-hero {
+  position: relative;
+}
+
+.hero-banner-button {
+  position: absolute;
+  left: 6.5%;
+  top: 67.8%;
+  width: 22.3%;
+  height: 7.9%;
+  z-index: 5;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease;
+ 
+}
+.hero-banner-button:hover{
+    background-color: rgba(214, 182, 108, 0.65);
+    box-shadow: 0 0 12px rgba(214, 182, 108, 0.35);
+   
+} 
+
+
+
+
+
+
+

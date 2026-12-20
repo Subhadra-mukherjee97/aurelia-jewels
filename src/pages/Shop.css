@@ -1,0 +1,254 @@
+
+/* SHOP PAGE */
+
+.shop-page {
+    min-height: 80vh;
+    background: #0d0d0d;
+    color: #ffffff;
+    padding: 60px 6.5% 90px;
+}
+
+/* SHOP HEADER */
+
+.shop-header {
+    text-align: center;
+    padding: 35px 0 50px;
+}
+
+.shop-header > p {
+    color: #d6b66c;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.shop-header h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 44px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.shop-header span {
+    color: #aaaaaa;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* CATEGORY FILTER */
+
+.shop-categories {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.shop-categories button {
+    background: transparent;
+    border: 1px solid #444444;
+    color: #cccccc;
+    padding: 12px 24px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.shop-categories button:hover,
+.shop-categories button.active-category {
+    background: #d6b66c;
+    border-color: #d6b66c;
+    color: #0d0d0d;
+}
+
+/* PRODUCT COUNT */
+
+.shop-result-count {
+    margin-bottom: 22px;
+}
+
+.shop-result-count p {
+    color: #aaaaaa;
+    font-size: 13px;
+}
+
+/* PRODUCT GRID */
+
+.shop-product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px 22px;
+}
+
+.shop-product-card {
+    display: block;
+    min-width: 0;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.shop-product-image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #151515;
+    margin-bottom: 16px;
+}
+
+.shop-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.shop-product-card:hover .shop-product-image img {
+    transform: scale(1.06);
+}
+
+/* PRODUCT INFORMATION */
+
+.shop-product-info p {
+    color: #d6b66c;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.shop-product-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+.shop-product-card:hover .shop-product-info h3 {
+    color: #d6b66c;
+}
+
+.shop-product-info span {
+    color: #d6b66c;
+    font-size: 14px;
+}
+
+/* EMPTY STATE */
+
+.shop-empty {
+    text-align: center;
+    color: #aaaaaa;
+    padding: 70px 10px;
+    font-size: 15px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .shop-page {
+        padding: 45px 5% 70px;
+    }
+
+    .shop-product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px 18px;
+    }
+
+    .shop-header h1 {
+        font-size: 36px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .shop-page {
+        padding: 30px 5% 55px;
+    }
+
+    .shop-header {
+        padding: 25px 0 35px;
+    }
+
+    .shop-header h1 {
+        font-size: 30px;
+    }
+
+    .shop-header span {
+        font-size: 12px;
+    }
+
+    .shop-categories {
+        gap: 9px;
+        margin-bottom: 30px;
+    }
+
+    .shop-categories button {
+        padding: 10px 13px;
+        font-size: 10px;
+    }
+
+    .shop-product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px 13px;
+    }
+
+    .shop-product-image {
+        margin-bottom: 12px;
+    }
+
+    .shop-product-info h3 {
+        font-size: 14px;
+    }
+
+    .shop-product-info span {
+        font-size: 12px;
+    }
+}
+/* SHOP TOOLBAR */
+.shop-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.shop-toolbar p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.shop-toolbar select {
+    background: #151515;
+    color: #d6b66c;
+    border: 1px solid #444;
+    padding: 11px 16px;
+    font-size: 12px;
+    cursor: pointer;
+    outline: none;
+}
+
+.shop-toolbar select:focus {
+    border-color: #d6b66c;
+}
+
+.shop-toolbar select option {
+    background: #151515;
+    color: #fff;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .shop-toolbar {
+        gap: 12px;
+    }
+
+    .shop-toolbar select {
+        padding: 9px 10px;
+        font-size: 10px;
+    }
+}
