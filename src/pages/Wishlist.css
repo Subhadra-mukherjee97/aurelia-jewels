@@ -154,3 +154,24 @@
     background: transparent;
     color: #d6b66c;
 }
+
+.wishlist-image-link {
+    display: block;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.wishlist-image-link img {
+    cursor: pointer;
+}
+
+.wishlist-name-link {
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.wishlist-name-link h3 {
+    cursor: pointer;
+}
+

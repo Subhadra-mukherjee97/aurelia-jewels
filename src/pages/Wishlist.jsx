@@ -1,6 +1,6 @@
 
 import { useContext } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import { CartContext } from "../context/CartContext";
 import { Heart, ShoppingBag } from "lucide-react";
 import "./Wishlist.css";
@@ -43,13 +43,23 @@ const Wishlist = () => {
                 <div className="wishlist-grid">
                     {wishlist.map((item) => (
                         <div className="wishlist-card" key={item.name}>
+                            <Link
+                                to={`/product/${encodeURIComponent(item.id || item.name)}`}
+                                className="wishlist-image-link"
+                            >
+                            
                             <div className="wishlist-image">
                                 <img src={item.image} alt={item.name} />
                             </div>
-
+                            </Link>
                             <div className="wishlist-details">
                                 <p>{item.category}</p>
+                                 <Link
+                                    to={`/product/${encodeURIComponent(item.id || item.name)}`}
+                                    className="wishlist-name-link"
+                                >
                                 <h3>{item.name}</h3>
+                                </Link>
                                 <h4>{item.price}</h4>
 
                                 <button
