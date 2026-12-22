@@ -1,16 +1,42 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# AURELIA JEWELS
 
-Currently, two official plugins are available:
+### Luxury Jewellery E-Commerce Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A modern, responsive jewellery e-commerce website built using React.js with a luxury design and user-friendly shopping experience.
 
-## React Compiler
+## Live Demo
+https://aurelia-jewels-xi.vercel.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## GitHub Repository
+https://github.com/Subhadra-mukherjee97/aurelia-jewels
 
-## Expanding the Oxlint configuration
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- React Router
+- Context API
+- Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Key Features
+- Responsive Design
+- Product Details
+- Shopping Cart
+- Wishlist
+- Product Search
+- Checkout
+- Order Confirmation
+
+## Installation
+
+1. Clone the repository.
+2. Run `npm install`.
+3. Run `npm run dev`.
+
+## Project Type
+Personal Frontend Development Project
+
+## Role
+Frontend Developer
